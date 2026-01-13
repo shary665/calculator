@@ -1,0 +1,108 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #DAF0FF;
+}
+
+.container{
+  padding: 200px 50px 40px ;
+  background-color: #17181A;
+  max-width: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 20px;
+  box-shadow: 12px 12px 40px #006BB5;
+}
+
+.button-rows{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.num-btn,
+.operator-btn,
+.equal-btn{
+  padding: 20px 30px;
+  border-radius: 16px;
+  font-size: 24px;
+  border: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.num-btn{
+  color: #29A8FF;
+  background-color: #303136;
+}
+.num-btn:hover{
+  background-color: #616161;
+}
+
+.operator-btn,
+.equal-btn{
+  color: #339DFF;
+background-color: #005DB2;
+}
+.operator-btn:hover,
+.equal-btn:hover{
+background-color: #007BFF;
+}
+
+.del-btn{
+ padding: 20px 30px;
+  border-radius: 10px;
+  font-size: 24px;
+  border: none;
+  transition: all 0.3s ease;
+  margin-right: 10px;
+  cursor: pointer;
+    color: #29A8FF;
+  background-color: #303136;
+}
+.del-btn:hover{
+  background-color: #616161;
+}
+
+#display-result{
+  color: white;
+  font-size: 44px;
+  align-self: flex-end;
+  margin-bottom: 30px;
+  min-height: 1.4em;  
+  overflow: auto;
+  max-width: 100%;
+}
+
+#display-result::-webkit-scrollbar{
+  appearance: none;
+}
+
+#display-cal{
+  align-self: flex-end;
+  color: #818181;
+  font-size: 24px;
+  min-height: 1.4em;  
+  overflow: auto;
+  max-width: 100%;
+}
+
+#display-cal::-webkit-scrollbar{
+  appearance: none;
+}
+
+#display-cal .op {
+  color: #109DFF; /* operators = blue */
+}
